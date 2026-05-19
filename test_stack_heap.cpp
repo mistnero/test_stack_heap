@@ -5,7 +5,15 @@
 
 int main()
 {
-    std::cout << "Hello World!\n";
+    int a = 10;
+    int* p = new int(20);
+    std::unique_ptr<int> u(new int(10));
+
+    std::cout << &a << std::endl;
+    std::cout << p << std::endl;
+    std::cout << u.get() << std::endl;
+
+    delete p;
 }
 
 // プログラムの実行: Ctrl + F5 または [デバッグ] > [デバッグなしで開始] メニュー
